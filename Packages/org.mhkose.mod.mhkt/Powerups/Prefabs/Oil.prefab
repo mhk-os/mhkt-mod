@@ -94,7 +94,7 @@ MonoBehaviour:
   armDelay: 0
   growTime: 0
   closeTime: 0
-  triggerVfx: {fileID: 0}
+  triggerVfx: {fileID: 4878780223240188328, guid: aa6378bcd1ef4cfb84efd5e7a396a6ec, type: 3}
   rehitCooldown: 2
   looksLikeItemBox: 0
   idleLoop:

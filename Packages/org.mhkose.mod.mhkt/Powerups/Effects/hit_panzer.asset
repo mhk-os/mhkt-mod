@@ -18,7 +18,8 @@ MonoBehaviour:
   icon: {fileID: 0}
   hidden: 0
   reaction: {fileID: 11400000, guid: c70bb9cfcbf5f43aaba65f494f27895f, type: 2}
-  overrides: []
+  overrides:
+  - spinSeconds
   duration: 3
   durationFromAnimation: 0
   refreshOnReapply: 1
@@ -38,6 +39,8 @@ MonoBehaviour:
   invertSteering: 0
   freezeKart: 0
   spinTurns: 1.5
+  spinSeconds: 1
+  steadySpin: 0
   upwardImpulse: 0
   respawnOnEnd: 0
   respawnBackDistance: 15

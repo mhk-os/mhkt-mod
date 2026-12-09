@@ -17,7 +17,7 @@ MonoBehaviour:
   sourceGame: mhkt
   icon: {fileID: 0}
   hidden: 0
-  duration: 5
+  duration: 2.5
   durationFromAnimation: 0
   refreshOnReapply: 1
   exclusiveBuff: 0

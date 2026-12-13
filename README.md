@@ -10,6 +10,10 @@ Music (including menu/title/highscore cues) is normalized per song to -16 LUFS. 
 
 The kart's engine is its own part (`Chassis/Engine`), split from the chassis mesh with the SDK's `KartEngineSplitter`. The colour variants show it with their own material. It shakes while the kart runs and is drawn smaller in the 100cc and 50cc classes.
 
+## Turtle shell
+
+While the Tank is active, you can drive through stompers and moving hazards. A burst marks the hit and the machine briefly speeds up on screen. Ordinary walls still block you.
+
 ## Oil slick
 
 The oil patch preserves its PNG's source alpha (`TextureImporterAlphaSource.FromInput`) and uses ordinary alpha blending without depth writes. Keep the texture's alpha channel and this import setting when replacing it; the road must remain visible around the spill instead of showing the rectangular quad.

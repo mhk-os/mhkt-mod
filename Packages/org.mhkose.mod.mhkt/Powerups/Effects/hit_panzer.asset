@@ -19,8 +19,10 @@ MonoBehaviour:
   hidden: 0
   reaction: {fileID: 11400000, guid: c70bb9cfcbf5f43aaba65f494f27895f, type: 2}
   overrides:
-  - spinSeconds
-  duration: 3
+  - gripMultiplier
+  - sideKnockSpeed
+  - runOver
+  duration: 1
   durationFromAnimation: 0
   refreshOnReapply: 1
   exclusiveBuff: 0
@@ -28,8 +30,9 @@ MonoBehaviour:
   maxSpeedMultiplier: 1
   modifiersMinSpeed: 0
   steeringMultiplier: 1
-  gripMultiplier: 1
+  gripMultiplier: 0.4
   forwardImpulse: 0
+  sideKnockSpeed: 13
   velocityRetain: 1
   velocityDamping: 1
   lockControls: 1
@@ -39,8 +42,6 @@ MonoBehaviour:
   invertSteering: 0
   freezeKart: 0
   spinTurns: 1.5
-  spinSeconds: 1
-  steadySpin: 0
   upwardImpulse: 0
   respawnOnEnd: 0
   respawnBackDistance: 15
@@ -53,7 +54,7 @@ MonoBehaviour:
   cancelsBuffs: 0
   survivesHits: 0
   ghost: 0
-  runOver: 0
+  runOver: 1
   hideKart: 0
   hideDelay: 0
   damage: -1

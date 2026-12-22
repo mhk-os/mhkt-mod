@@ -12,6 +12,8 @@ The kart's engine is its own part (`Chassis/Engine`), split from the chassis mes
 
 ## Turtle shell
 
+The Tank knocks other karts sideways. Racers can drive through a kart during its 1-second spin.
+
 While the Tank is active, you can drive through stompers and moving hazards. A burst marks the hit and the machine briefly speeds up on screen. Ordinary walls still block you.
 
 ## Oil slick

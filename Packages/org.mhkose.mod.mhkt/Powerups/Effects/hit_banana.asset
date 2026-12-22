@@ -25,7 +25,7 @@ MonoBehaviour:
   - lockControls
   - spinTurns
   - applySound
-  duration: 3
+  duration: 1
   durationFromAnimation: 0
   refreshOnReapply: 1
   exclusiveBuff: 0
@@ -44,8 +44,6 @@ MonoBehaviour:
   invertSteering: 0
   freezeKart: 0
   spinTurns: 2
-  spinSeconds: 1.5
-  steadySpin: 0
   upwardImpulse: 0
   respawnOnEnd: 0
   respawnBackDistance: 15

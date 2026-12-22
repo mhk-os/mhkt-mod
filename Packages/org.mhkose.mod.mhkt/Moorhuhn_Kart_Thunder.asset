@@ -16,7 +16,8 @@ MonoBehaviour:
   title: Moorhuhn Kart Thunder
   author: Phenomedia / Sproing (original), MHK:OSE port
   version: 
-  description: 'Tracks, arenas, powerups and pickups of Moorhuhn Kart: Thunder (2008).'
+  gameplayVersion: 2
+  description: 'Adds content from Moorhuhn Kart: Thunder.'
   loadOrder: 40
   includes: []
   logo: {fileID: 2800000, guid: cebf6fe096bd417b97cd5d1fd68cbd9d, type: 3}

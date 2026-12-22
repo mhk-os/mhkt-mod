@@ -19,6 +19,7 @@ MonoBehaviour:
   hidden: 0
   reaction: {fileID: 11400000, guid: 1aa2377ba80624b5790ad3d9dc15929a, type: 2}
   overrides:
+  - fishtail
   - applySound
   duration: 5
   durationFromAnimation: 0
@@ -29,6 +30,7 @@ MonoBehaviour:
   modifiersMinSpeed: 0
   steeringMultiplier: 1
   gripMultiplier: 0.25
+  fishtail: 1
   forwardImpulse: 0
   velocityRetain: 1
   velocityDamping: 0
